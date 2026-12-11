@@ -1,43 +1,44 @@
-# Proyecto — Sistema de Gestión de Incidencias con PostgreSQL
+# Sistema de Gestión de Incidencias con PostgreSQL
 
-## Objetivo
-Construir una base de datos relacional para registrar usuarios, técnicos, categorías y tickets de una mesa de ayuda.
+## Descripción del proyecto
 
-## Requisitos
-- PostgreSQL 14 o superior (recomendado).
-- pgAdmin 4 o `psql`.
+Este proyecto consiste en el diseño e implementación de una base de datos relacional para gestionar incidencias de una mesa de ayuda (Help Desk), utilizando PostgreSQL y SQL.
 
-## Orden de ejecución
-1. Ejecutar `00_crear_base_datos.sql` conectado a la base `postgres`.
-2. Conectarse a `sistema_mesa_ayuda`.
-3. Ejecutar `01_esquema_y_tablas.sql`.
-4. Ejecutar `02_datos_de_prueba.sql`.
-5. Ejecutar `03_consultas_y_reportes.sql`.
-6. Leer `04_mantenimiento_y_backup.md` y practicar los comandos de respaldo desde terminal.
+El sistema permite organizar información de usuarios, técnicos, categorías y tickets, facilitando el seguimiento de incidencias y la generación de reportes.
 
-## Modelo de datos
-- `usuarios`: personas que reportan incidencias.
-- `tecnicos`: personal que atiende incidencias.
-- `categorias`: clasificación de tickets.
-- `tickets`: registro central que referencia a las otras tres tablas.
+## Tecnologías utilizadas
 
-## Qué debes comprender
-- PRIMARY KEY: identifica cada fila.
-- FOREIGN KEY: conecta tablas y mantiene integridad referencial.
-- NOT NULL y UNIQUE: evitan datos ausentes o duplicados en campos clave.
-- CHECK: limita valores permitidos.
-- JOIN: combina información relacionada.
-- GROUP BY: agrupa filas para calcular indicadores.
-- INDEX: puede acelerar búsquedas, pero también tiene costo de almacenamiento y mantenimiento.
-- VIEW: guarda una consulta con nombre para reutilizarla.
+- PostgreSQL 19
+- pgAdmin 4
+- SQL
 
-## Evidencias para GitHub
-Incluye capturas de:
-1. Tablas creadas en pgAdmin.
-2. Datos insertados.
-3. Consulta JOIN mostrando ticket, usuario, técnico y categoría.
-4. Reporte de tickets por categoría.
-5. Vista `vw_resumen_tickets`.
-6. Respaldo creado y restauración de prueba.
+## Desarrollo del proyecto
 
-Los datos son ficticios. No utilizar información de clientes o empleadores reales.
+Durante el desarrollo se trabajó en:
+
+- Creación de una base de datos y organización mediante esquemas.
+- Diseño de tablas y definición de claves primarias y foráneas.
+- Establecimiento de relaciones entre usuarios, técnicos, categorías y tickets.
+- Inserción de datos ficticios para realizar pruebas.
+- Elaboración de consultas SQL utilizando SELECT, WHERE, JOIN, GROUP BY y ORDER BY.
+- Generación de reportes para analizar incidencias por categoría, prioridad y estado.
+- Creación de vistas e índices.
+- Prácticas de mantenimiento, respaldo y restauración de bases de datos.
+
+## Estructura del proyecto
+
+| Archivo | Descripción |
+|---|---|
+| `00_crear_base_datos.sql` | Creación de la base de datos. |
+| `01_esquema_y_tablas.sql` | Creación de tablas y relaciones. |
+| `02_datos_de_prueba.sql` | Inserción de datos ficticios. |
+| `03_consultas_y_reportes.sql` | Consultas SQL y reportes. |
+| `04_mantenimiento_y_backup.md` | Procedimientos de mantenimiento y respaldo. |
+
+## Objetivo de aprendizaje
+
+Fortalecer conocimientos prácticos en SQL, modelado relacional y administración básica de bases de datos PostgreSQL, como parte de mi preparación para desarrollarme profesionalmente en el área de bases de datos.
+
+## Consideraciones
+
+Todos los datos utilizados son ficticios y fueron creados exclusivamente con fines educativos. No se utiliza información de clientes ni de empleadores reales.
