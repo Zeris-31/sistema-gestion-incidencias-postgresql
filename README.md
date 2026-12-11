@@ -1,4 +1,4 @@
-# Proyecto 1 — Sistema de Gestión de Incidencias con PostgreSQL
+# Proyecto — Sistema de Gestión de Incidencias con PostgreSQL
 
 ## Objetivo
 Construir una base de datos relacional para registrar usuarios, técnicos, categorías y tickets de una mesa de ayuda.
